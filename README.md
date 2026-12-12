@@ -8,7 +8,7 @@ Get a DokuWiki installation with a website in a single line of command.
 
 ## Example: Starter Web Site
 
-To get a [Dokuwiki server](https://dokuwiki.org) with the [Combostrap Starter Site](https://github.com/ComboStrap/site-starter) available at http://localhost:8080, execute:
+To get a [DokuWiki server](https://dokuwiki.org) with the [Combostrap Starter Site](https://github.com/ComboStrap/site-starter) available at http://localhost:8080, execute:
 ```bash
 docker run \
   --name combo-site-starter \
@@ -202,7 +202,7 @@ containers:
 ### Disable Automatic Default Starter WebSite Installation
 
 By default, this image will [install the default Starter ComboStrap WebSite](https://combostrap.com/admin/combostrap-website-5gxpcdgy#default_website)
-automatically after the initial Dokuwiki Installation.
+automatically after the initial DokuWiki Installation.
 
 To disable this behavior, you need to set the `DOKU_DOCKER_STARTER_SITE` environment variable to `false`
 

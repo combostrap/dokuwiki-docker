@@ -11,10 +11,11 @@ RUN xcaddy build \
 # We start from the Php FPM image
 # https://hub.docker.com/_/php/
 # Dockerfile is at: https://github.com/docker-library/php/blob/master/8.3/bookworm/fpm/Dockerfile
-FROM php:8.3-fpm-bookworm
+# Update php: https://www.php.net/index.php#2026-10-21-5
+FROM php:8.3.36-fpm-bookworm
 
 # The build version
-ARG DOKUWIKI_VERSION_BUILD="2026-07-14b"
+ARG DOKUWIKI_VERSION_BUILD="2026-07-14c"
 
 ####################################
 # Package Installation
