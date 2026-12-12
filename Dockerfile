@@ -15,7 +15,7 @@ RUN xcaddy build \
 FROM php:8.3.36-fpm-bookworm
 
 # The build version
-ARG DOKUWIKI_VERSION_BUILD="2026-07-14c"
+ARG DOKUWIKI_VERSION_BUILD="2026-07-14d"
 
 ####################################
 # Package Installation

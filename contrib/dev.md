@@ -6,7 +6,7 @@ The entrypoint is [dokuwiki-docker-entrypoint](../resources/dokuwiki-docker/bin/
 
 ## How to develop the Docker image
 
-* Change the dokuwiki version in:
+* Change the DokuWiki version in:
   * the [.envrc](../.envrc) if relevant
   * the [Dockerfile](../Dockerfile)
 * Build
@@ -15,15 +15,17 @@ The entrypoint is [dokuwiki-docker-entrypoint](../resources/dokuwiki-docker/bin/
 dock-x build
 ```
 
-* Push if satisfied
+* If satisfied, deploy
+
+```bash
+task build
+task push
+```
+
+Equivalent to:
 
 ```bash
 dock-x push
-```
-
-Latest:
-
-```bash
 docker image rm ghcr.io/combostrap/dokuwiki:php8.3-latest
 DOCK_X_TAG="php8.3-latest" dock-x build
 DOCK_X_TAG="php8.3-latest" dock-x push
